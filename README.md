@@ -27,30 +27,6 @@
 - 💡 Love solving real-world engineering problems.
 - 📫 Reach me: **hr872259@gmail.com**
 
-### 🛠️ Tech Stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java" />
-</p>
-
-**Backend & Database**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,redis" />
-</p>
-
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-</p>
-
-**Tools & Cloud**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,aws,cloudflare" />
-</p>
-
----
-
 ### 📊 GitHub Statistics
 
 <p align="center">
